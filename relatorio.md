@@ -22,6 +22,8 @@ As variáveis explicativas foram desenhadas sob 4 pilares comportamentais:
 3. **Engajamento Ativo:** `cliente_engajado_notif` (notificações ativas conjugadas com atividade de compra recente).
 4. **Interações Lineares:** `inter_dist_notif` (interação da barreira física com o canal push) e `inter_dist_match` (interação da distância com a afinidade de categoria).
 
+**Variáveis mais importantes (correlação com `retirou`):** o **atrito espacial** domina negativamente (`distancia_km`: **-0,342**; `dist_quadrado`: **-0,330**; `log_distancia`: **-0,329**), enquanto **engajamento e proximidade** lideram positivamente (`notificacoes_ativas`: **+0,249**; `cliente_engajado_notif`: **+0,236**; `mesmo_bairro`: **+0,204**), seguidos por posicionamento de preço e hábito (`ratio_preco_cardapio`: **+0,144**; `compras_90d`: **+0,140**; `preco_reais`: **+0,134**; `match_categoria`: **+0,130**).
+
 ![Gráfico correlação de Pearson das Variáveis com o Resgate](graficos/correlacao_de_pearson.png)
 
 ### 1.3 Avaliação Comparativa e Calibração
@@ -52,6 +54,8 @@ Onde:
 3. **Exclusividade do Bar:** $\sum_{p} x_{c,e,p} \le 1, \quad \forall c, e$.
 4. **Fronteira Geográfica:** Filtro de elegibilidade física para distância $\le 5.0\text{ km}$ via fórmula de Haversine.
 
+**Por que o plano é barato:** em vez de escolher apenas o produto mais barato ou os clientes com maior chance isoladamente, o MILP decide **globalmente** qual produto oferecer para qual cliente equilibrando o subsídio esperado (`p × preço`) e o custo fixo de disparo (**R\$ 1,00**). Com isso, evita desperdiçar cupons em excesso para o mesmo bar, preserva o limite de 5 envios/cliente para atender estabelecimentos mais difíceis e usa poda prévia (`cand_reduzido`, mantendo por par cliente–bar o item de menor custo por cliente esperado e o de maior chance de retirada) para acelerar a busca por uma solução de custo mínimo viável para todos os 50 parceiros.
+
 ### 2.2 Eficiência Financeira: MILP vs. Solução Gulosa
 
 | Indicador Métrica | Plano Ótimo (MILP) | Baseline Gulosa (Óbvia) |
@@ -70,6 +74,7 @@ Onde:
 A vida real é estocástica. Simulando 10.000 cenários de binomial independente com as probabilidades do modelo:
 * **Risco Médio de Subalimentação:** O risco médio de um bar ficar abaixo de 20 clientes reais é de **40.8%** no limite exato de 20.00 esperados.
 * **Casos Críticos:** Estabelecimentos como `E030` (esperado de 20.03) apresentam **43.7%** de risco de resgates reais < 20, com intervalo de confiança (90%) entre **15 e 25** resgates.
+* **Faixa Prevista por Estabelecimento e Outros Riscos:** Os 50 estabelecimentos têm valor esperado entre **20,00 e 20,68** clientes, com IC 90% típico de **15 a 25** resgates e risco individual entre **31,5%** (`E050`) e **44,7%** (`E030`) — o detalhamento completo por bar está em `entregas/previsibilidade_mc.csv`. Além da variância natural dos sorteios, há risco de **erro de estimação do modelo** (média prevista ligeiramente abaixo da real em out/2026: `0,498` vs. `0,523`), **correlação entre resgates** (ex.: clima, feriados ou eventos locais derrubando vários clientes ao mesmo tempo) e **capacidade/ruptura operacional** no local.
 * *Mitigação Sugerida:* Para rodar o plano com segurança de 95% em produção, deve-se elevar a restrição do solver para uma margem de segurança maior de clientes esperados por bar.
 
 ![Gráficos Simulação de Monte Carlo](graficos/graficos_simulacao_de_monte_carlo.png)
@@ -110,3 +115,16 @@ A força de vendas e trade marketing deve focar nos 10 bares com maior volume tr
 Este Top 10 representa **R\$ 2,64 milhões em vendas físicas (55,4% de todo o volume fora do Budd)**.
 
 * **Plano Tático O2O:** Integrar o plano de cupons da Parte 2 com ativação presencial (displays de mesa com QR Code direcionado, treinamento de garçons para incentivar o fechamento in-app). Um ganho de eficiência de apenas 15% na conversão offline-to-online desse Top 10 retornará mais de **R\$ 390.000** em transações digitais adicionais para o budd.
+
+---
+
+## 4. Próximos Passos: O que Faria com Mais Tempo ou Mais Dados
+
+* **Com mais tempo (modelagem e otimização):**
+  * **Validação e calibração mais robustas:** validação temporal em janela deslizante (*rolling window*), ajuste de hiperparâmetros e comparação com *CatBoost*/XGBoost e calibração isotônica/Platt dedicada.
+  * **Otimização sob incerteza:** substituir a meta determinística (`>= 20`) por uma formulação com margem de segurança (*chance-constrained* / meta robusta) para garantir **P(resgates reais ≥ 20) ≥ 95%**, além de ampliar o `time_limit` do solver sobre o espaço completo de candidatos.
+  * **Experimentação:** validar em produção via **teste A/B** (controle vs. plano otimizado) para medir *uplift* incremental real e calibrar o impacto de fadiga de cupom.
+* **Com mais dados (sinal preditivo e negócio):**
+  * **Contexto temporal e operacional:** data/hora e dia da semana do envio, validade do cupom, clima, feriados e eventos locais.
+  * **Comportamento no app e valor do pedido:** taxas de abertura de push/cliques, histórico completo da comanda (não só o item promocionado) e **margem por produto** para otimizar retorno líquido em vez de apenas custo do cupom.
+  * **Atribuição O2O:** rastreamento de QR Code em mesa e identificação de clientes recorrentes para diferenciar aquisição genuína de canibalização.
