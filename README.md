@@ -10,20 +10,30 @@ Guia rápido para reproduzir o notebook [main.ipynb](main.ipynb), dividido em tr
 
 ```text
 teste-estagio-dados-budd/
-├── main.ipynb                   # Resolução completa
-├── requirements.txt             # Dependências Python
-├── dados/                       # Bases de entrada (CSV)
+├── .gitignore                               # Arquivos e pastas ignorados pelo Git
+├── README.md                                # Guia rápido de execução e estrutura
+├── Relatorio.md                             # Relatório técnico executivo
+├── requirements.txt                         # Dependências Python
+├── main.ipynb                               # Notebook com a resolução completa
+├── validar.py                               # Script de validação das entregas
+├── dados/                                   # Bases de entrada (CSV)
 │   ├── cardapio.csv
 │   ├── clientes.csv
 │   ├── estabelecimentos.csv
 │   ├── historico_promocoes.csv
 │   ├── pares_teste.csv
 │   └── vendas_mensais.csv
-└── entregas/                    # Saídas geradas pelo notebook
-    ├── previsoes_teste.csv
-    ├── plano.csv
-    ├── previsibilidade_mc.csv
-    └── top10_prioritarios_bonus.csv
+├── entregas/                                # Saídas geradas pelo notebook
+│   ├── plano.csv
+│   ├── previsibilidade_mc.csv
+│   ├── previsoes_teste.csv
+│   └── top10_prioritarios_bonus.csv
+└── graficos/                                # Figuras referenciadas no relatório
+    ├── cobertura_milp_vs_baseline.png
+    ├── correlacao_de_pearson.png
+    ├── curva_calibracao_rl.png
+    ├── evolucao_mensal_e_distribuicao_budd.png
+    └── graficos_simulacao_de_monte_carlo.png
 ```
 
 ## Como Executar
