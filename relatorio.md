@@ -1,7 +1,7 @@
-# Relatório Técnico Executivo: Otimização Promocional e Estratégia de Crescimento (O2O) no budd
+# Relatório Técnico: Otimização Promocional e Estratégia de Crescimento (O2O) no budd
 
-**Candidato:** Estágio em Dados — budd  
-**Data:** Novembro de 2026  
+**Candidato:** Guilherme de Matos Diniz
+**Data:** 19 de novembro de 2026  
 **Ferramentas Utilizadas:** Python, Scipy (MILP / HiGHS Solver), Scikit-Learn, Statsmodels, Seaborn, Matplotlib  
 
 ---
