@@ -1,0 +1,51 @@
+estabelecimento_id,nome,tipo,bairro,latitude,longitude,nota_media
+E001,Choperia Batuque,bar,Renascença,-2.5076,-44.2861,4.5
+E002,Choperia Garapa,bar,Cohama,-2.5125,-44.2561,4.5
+E003,Bar Atalaia,bar,Renascença,-2.4999,-44.29,3.8
+E004,Bar Buriti,bar,Cohama,-2.5133,-44.2511,4.2
+E005,Bar Vento Norte,bar,Centro,-2.5242,-44.3072,4.0
+E006,Bar e Petiscaria Cantaria,bar,Renascença,-2.4933,-44.2931,3.8
+E007,Choperia Palmeira,bar,Ponta d'Areia,-2.4965,-44.3095,4.4
+E008,Boteco Lagoa,bar,Ponta d'Areia,-2.4977,-44.3055,4.0
+E009,Boteco Barlavento,bar,Renascença,-2.5086,-44.2887,4.3
+E010,Bar Bumba,bar,São Francisco,-2.5117,-44.3014,4.4
+E011,Bar e Petiscaria Tiquira,bar,Cohab,-2.54,-44.2165,3.4
+E012,Bar Areia Fina,bar,Cohatrac,-2.5525,-44.2088,3.8
+E013,Boteco Lua Cheia,bar,Renascença,-2.5013,-44.2806,4.2
+E014,Bar Conchas,bar,Centro,-2.5381,-44.3065,4.1
+E015,Bar e Petiscaria Coqueiral,bar,Centro,-2.5252,-44.3006,4.1
+E016,Choperia Sabiá,bar,Centro,-2.5321,-44.2971,4.0
+E017,Bar e Petiscaria Saveiro,bar,São Francisco,-2.5171,-44.2946,4.7
+E018,Bar e Petiscaria Ilha,bar,Cohab,-2.5431,-44.2287,4.0
+E019,Bar Cajá,bar,Centro,-2.5286,-44.3056,4.2
+E020,Bar Mangue,bar,Vinhais,-2.5207,-44.2724,4.7
+E021,Choperia Brisa,bar,Calhau,-2.4964,-44.2573,4.7
+E022,Choperia Pirâmide,bar,Cohama,-2.5152,-44.246,4.0
+E023,Bar Tambor,bar,Ponta d'Areia,-2.4992,-44.3099,4.6
+E024,Choperia Bacuri,bar,Centro,-2.5373,-44.3041,4.6
+E025,Boteco Galeria,bar,São Francisco,-2.5154,-44.2957,4.4
+E026,Choperia Sereia,bar,Anil,-2.5439,-44.2385,4.2
+E027,Boteco Ribamar,bar,Turu,-2.5019,-44.2233,4.3
+E028,Bar e Petiscaria Guarás,bar,Cohama,-2.5219,-44.2477,3.9
+E029,Bar Azulejo,bar,São Francisco,-2.5182,-44.2955,4.4
+E030,Choperia Arraial,bar,Anil,-2.5438,-44.249,3.7
+E031,Restaurante Juçara,restaurante,Vinhais,-2.5146,-44.2641,4.0
+E032,Cozinha Amarelinho,restaurante,Cohama,-2.5168,-44.2446,3.9
+E033,Bistrô Reggae Sol,restaurante,Ponta d'Areia,-2.4989,-44.302,4.7
+E034,Restaurante Maré Alta,restaurante,Centro,-2.5317,-44.3013,4.3
+E035,Cozinha Varanda,restaurante,Ponta d'Areia,-2.5013,-44.3085,4.2
+E036,Restaurante Caboclo,restaurante,Cohab,-2.5434,-44.2174,3.7
+E037,Restaurante Cacimba,restaurante,Cohama,-2.5186,-44.2496,4.3
+E038,Cozinha Tucum,restaurante,Centro,-2.541,-44.3065,4.1
+E039,Cozinha Esquina,restaurante,Calhau,-2.4882,-44.2611,4.2
+E040,Bistrô Cuxá,restaurante,Renascença,-2.4959,-44.2891,4.0
+E041,Casa de Shows Quintal,produtora,Cohatrac,-2.555,-44.2017,4.8
+E042,Coletivo Maracá,produtora,Turu,-2.5007,-44.2215,4.9
+E043,Produtora Sanfona,produtora,Centro,-2.5296,-44.3055,4.0
+E044,Coletivo Sobrado,produtora,Calhau,-2.4883,-44.2619,4.4
+E045,Casa de Shows Baía,produtora,São Francisco,-2.5238,-44.3012,4.8
+E046,Casa de Shows Murici,produtora,Renascença,-2.5062,-44.286,4.0
+E047,Coletivo Jangada,produtora,Ponta d'Areia,-2.4917,-44.3039,4.2
+E048,Casa de Shows Pedra Branca,produtora,Ponta d'Areia,-2.4975,-44.3043,3.9
+E049,Produtora Boi de Ouro,produtora,Anil,-2.5444,-44.2407,4.5
+E050,Casa de Shows Farol,produtora,Calhau,-2.4833,-44.2612,4.1

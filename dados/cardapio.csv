@@ -1,0 +1,340 @@
+produto_id,estabelecimento_id,nome,categoria,preco_centavos,elegivel_promocao
+P0001,E001,Cerveja long neck,cerveja,1550,1
+P0002,E001,Gin tônica,drink,2800,1
+P0003,E001,Dose de cachaça,dose,2150,1
+P0004,E001,Batata frita,petisco,4950,1
+P0005,E001,Torresmo,petisco,4400,1
+P0006,E001,Guaraná Jesus lata,refrigerante,1000,1
+P0007,E001,Água mineral,agua,550,0
+P0008,E002,Cerveja long neck,cerveja,1100,1
+P0009,E002,Chope 300 ml,cerveja,1300,1
+P0010,E002,Caipiroska,drink,2950,1
+P0011,E002,Dose de whisky,dose,1700,1
+P0012,E002,Batata frita,petisco,2450,1
+P0013,E002,Torresmo,petisco,2450,1
+P0014,E002,Refrigerante lata,refrigerante,850,1
+P0015,E002,Água com gás,agua,500,0
+P0016,E003,Cerveja long neck,cerveja,1250,1
+P0017,E003,Cerveja 600 ml,cerveja,1550,1
+P0018,E003,Gin tônica,drink,3100,1
+P0019,E003,Dose de cachaça,dose,2450,1
+P0020,E003,Isca de peixe,petisco,3800,1
+P0021,E003,Pastel (6 un),petisco,3200,1
+P0022,E003,Refrigerante lata,refrigerante,1000,1
+P0023,E003,Água com gás,agua,500,0
+P0024,E004,Cerveja 600 ml,cerveja,1700,1
+P0025,E004,Caipirinha,drink,2400,1
+P0026,E004,Dose de whisky,dose,1950,1
+P0027,E004,Pastel (6 un),petisco,3450,1
+P0028,E004,Isca de peixe,petisco,4800,1
+P0029,E004,Suco natural,refrigerante,1000,1
+P0030,E004,Água mineral,agua,700,0
+P0031,E005,Chope 300 ml,cerveja,1100,1
+P0032,E005,Gin tônica,drink,3050,1
+P0033,E005,Dose de whisky,dose,1150,1
+P0034,E005,Pastel (6 un),petisco,3550,1
+P0035,E005,Torresmo,petisco,2900,1
+P0036,E005,Suco natural,refrigerante,550,1
+P0037,E005,Água mineral,agua,350,0
+P0038,E006,Cerveja long neck,cerveja,1000,1
+P0039,E006,Caipirinha,drink,3150,1
+P0040,E006,Dose de cachaça,dose,1650,1
+P0041,E006,Batata frita,petisco,3650,1
+P0042,E006,Pastel (6 un),petisco,3850,1
+P0043,E006,Refrigerante lata,refrigerante,600,1
+P0044,E006,Água com gás,agua,450,0
+P0045,E007,Cerveja 600 ml,cerveja,1150,1
+P0046,E007,Chope 300 ml,cerveja,1600,1
+P0047,E007,Caipirinha,drink,2750,1
+P0048,E007,Dose de tiquira,dose,1600,1
+P0049,E007,Pastel (6 un),petisco,3300,1
+P0050,E007,Caranguejo,petisco,4550,1
+P0051,E007,Guaraná Jesus lata,refrigerante,1050,1
+P0052,E007,Água com gás,agua,400,0
+P0053,E008,Cerveja long neck,cerveja,1700,1
+P0054,E008,Chope 300 ml,cerveja,1250,1
+P0055,E008,Gin tônica,drink,2350,1
+P0056,E008,Dose de tiquira,dose,2000,1
+P0057,E008,Caranguejo,petisco,3400,1
+P0058,E008,Torresmo,petisco,3650,1
+P0059,E008,Refrigerante lata,refrigerante,650,1
+P0060,E008,Água com gás,agua,450,0
+P0061,E009,Chope 300 ml,cerveja,1600,1
+P0062,E009,Caipiroska,drink,3350,1
+P0063,E009,Dose de whisky,dose,1800,1
+P0064,E009,Batata frita,petisco,3600,1
+P0065,E009,Pastel (6 un),petisco,4200,1
+P0066,E009,Refrigerante lata,refrigerante,750,1
+P0067,E009,Água com gás,agua,600,0
+P0068,E010,Chope 300 ml,cerveja,1050,1
+P0069,E010,Cerveja 600 ml,cerveja,1300,1
+P0070,E010,Gin tônica,drink,2200,1
+P0071,E010,Dose de cachaça,dose,1700,1
+P0072,E010,Isca de peixe,petisco,2750,1
+P0073,E010,Pastel (6 un),petisco,3200,1
+P0074,E010,Guaraná Jesus lata,refrigerante,650,1
+P0075,E010,Água com gás,agua,500,0
+P0076,E011,Cerveja 600 ml,cerveja,1400,1
+P0077,E011,Chope 300 ml,cerveja,1500,1
+P0078,E011,Gin tônica,drink,2350,1
+P0079,E011,Dose de whisky,dose,1500,1
+P0080,E011,Torresmo,petisco,3800,1
+P0081,E011,Isca de peixe,petisco,2750,1
+P0082,E011,Suco natural,refrigerante,600,1
+P0083,E011,Água com gás,agua,450,0
+P0084,E012,Chope 300 ml,cerveja,1650,1
+P0085,E012,Drink da casa,drink,2000,1
+P0086,E012,Dose de cachaça,dose,2000,1
+P0087,E012,Caranguejo,petisco,3250,1
+P0088,E012,Batata frita,petisco,4400,1
+P0089,E012,Suco natural,refrigerante,650,1
+P0090,E012,Água com gás,agua,350,0
+P0091,E013,Cerveja 600 ml,cerveja,1600,1
+P0092,E013,Cerveja long neck,cerveja,1150,1
+P0093,E013,Gin tônica,drink,3500,1
+P0094,E013,Dose de cachaça,dose,2050,1
+P0095,E013,Batata frita,petisco,4300,1
+P0096,E013,Isca de peixe,petisco,3950,1
+P0097,E013,Suco natural,refrigerante,800,1
+P0098,E013,Água mineral,agua,350,0
+P0099,E014,Chope 300 ml,cerveja,900,1
+P0100,E014,Cerveja 600 ml,cerveja,1350,1
+P0101,E014,Gin tônica,drink,3050,1
+P0102,E014,Dose de tiquira,dose,1800,1
+P0103,E014,Caranguejo,petisco,2850,1
+P0104,E014,Suco natural,refrigerante,650,1
+P0105,E014,Água com gás,agua,550,0
+P0106,E015,Cerveja long neck,cerveja,1600,1
+P0107,E015,Caipirinha,drink,2950,1
+P0108,E015,Dose de tiquira,dose,1700,1
+P0109,E015,Torresmo,petisco,3150,1
+P0110,E015,Caranguejo,petisco,4000,1
+P0111,E015,Suco natural,refrigerante,800,1
+P0112,E015,Água mineral,agua,550,0
+P0113,E016,Cerveja long neck,cerveja,1650,1
+P0114,E016,Cerveja 600 ml,cerveja,1600,1
+P0115,E016,Drink da casa,drink,3750,1
+P0116,E016,Dose de whisky,dose,1500,1
+P0117,E016,Pastel (6 un),petisco,5200,1
+P0118,E016,Guaraná Jesus lata,refrigerante,800,1
+P0119,E016,Água com gás,agua,500,0
+P0120,E017,Cerveja 600 ml,cerveja,1350,1
+P0121,E017,Cerveja long neck,cerveja,1250,1
+P0122,E017,Caipiroska,drink,2350,1
+P0123,E017,Dose de whisky,dose,1900,1
+P0124,E017,Isca de peixe,petisco,2900,1
+P0125,E017,Batata frita,petisco,2800,1
+P0126,E017,Suco natural,refrigerante,500,1
+P0127,E017,Água mineral,agua,450,0
+P0128,E018,Cerveja 600 ml,cerveja,1200,1
+P0129,E018,Drink da casa,drink,2200,1
+P0130,E018,Dose de whisky,dose,1550,1
+P0131,E018,Pastel (6 un),petisco,3700,1
+P0132,E018,Batata frita,petisco,2450,1
+P0133,E018,Suco natural,refrigerante,750,1
+P0134,E018,Água mineral,agua,500,0
+P0135,E019,Cerveja 600 ml,cerveja,1150,1
+P0136,E019,Caipirinha,drink,2000,1
+P0137,E019,Dose de tiquira,dose,1950,1
+P0138,E019,Batata frita,petisco,2250,1
+P0139,E019,Pastel (6 un),petisco,3400,1
+P0140,E019,Refrigerante lata,refrigerante,600,1
+P0141,E019,Água mineral,agua,450,0
+P0142,E020,Cerveja 600 ml,cerveja,1150,1
+P0143,E020,Caipiroska,drink,3550,1
+P0144,E020,Dose de cachaça,dose,1750,1
+P0145,E020,Pastel (6 un),petisco,3500,1
+P0146,E020,Refrigerante lata,refrigerante,800,1
+P0147,E020,Água com gás,agua,400,0
+P0148,E021,Cerveja 600 ml,cerveja,1250,1
+P0149,E021,Chope 300 ml,cerveja,900,1
+P0150,E021,Caipirinha,drink,2250,1
+P0151,E021,Dose de whisky,dose,1850,1
+P0152,E021,Caranguejo,petisco,2900,1
+P0153,E021,Isca de peixe,petisco,2500,1
+P0154,E021,Refrigerante lata,refrigerante,850,1
+P0155,E021,Água mineral,agua,400,0
+P0156,E022,Cerveja long neck,cerveja,1100,1
+P0157,E022,Cerveja 600 ml,cerveja,1600,1
+P0158,E022,Gin tônica,drink,2400,1
+P0159,E022,Dose de whisky,dose,2250,1
+P0160,E022,Torresmo,petisco,3950,1
+P0161,E022,Guaraná Jesus lata,refrigerante,800,1
+P0162,E022,Água com gás,agua,500,0
+P0163,E023,Cerveja 600 ml,cerveja,1350,1
+P0164,E023,Cerveja long neck,cerveja,1550,1
+P0165,E023,Gin tônica,drink,2900,1
+P0166,E023,Dose de cachaça,dose,2000,1
+P0167,E023,Caranguejo,petisco,3950,1
+P0168,E023,Pastel (6 un),petisco,3900,1
+P0169,E023,Refrigerante lata,refrigerante,600,1
+P0170,E023,Água com gás,agua,350,0
+P0171,E024,Chope 300 ml,cerveja,1150,1
+P0172,E024,Cerveja long neck,cerveja,1650,1
+P0173,E024,Drink da casa,drink,2700,1
+P0174,E024,Dose de tiquira,dose,1950,1
+P0175,E024,Torresmo,petisco,4200,1
+P0176,E024,Caranguejo,petisco,5100,1
+P0177,E024,Guaraná Jesus lata,refrigerante,1100,1
+P0178,E024,Água mineral,agua,650,0
+P0179,E025,Chope 300 ml,cerveja,1300,1
+P0180,E025,Cerveja 600 ml,cerveja,1450,1
+P0181,E025,Caipirinha,drink,3350,1
+P0182,E025,Dose de whisky,dose,1900,1
+P0183,E025,Caranguejo,petisco,4750,1
+P0184,E025,Isca de peixe,petisco,3500,1
+P0185,E025,Guaraná Jesus lata,refrigerante,750,1
+P0186,E025,Água mineral,agua,600,0
+P0187,E026,Cerveja long neck,cerveja,1250,1
+P0188,E026,Caipiroska,drink,2500,1
+P0189,E026,Dose de tiquira,dose,1950,1
+P0190,E026,Pastel (6 un),petisco,4250,1
+P0191,E026,Guaraná Jesus lata,refrigerante,700,1
+P0192,E026,Água mineral,agua,550,0
+P0193,E027,Cerveja long neck,cerveja,1050,1
+P0194,E027,Drink da casa,drink,1650,1
+P0195,E027,Dose de cachaça,dose,1750,1
+P0196,E027,Isca de peixe,petisco,3550,1
+P0197,E027,Pastel (6 un),petisco,2250,1
+P0198,E027,Guaraná Jesus lata,refrigerante,700,1
+P0199,E027,Água com gás,agua,550,0
+P0200,E028,Cerveja 600 ml,cerveja,1450,1
+P0201,E028,Gin tônica,drink,2250,1
+P0202,E028,Dose de whisky,dose,1950,1
+P0203,E028,Caranguejo,petisco,3000,1
+P0204,E028,Torresmo,petisco,2650,1
+P0205,E028,Refrigerante lata,refrigerante,650,1
+P0206,E028,Água mineral,agua,450,0
+P0207,E029,Chope 300 ml,cerveja,1400,1
+P0208,E029,Gin tônica,drink,2550,1
+P0209,E029,Dose de cachaça,dose,1900,1
+P0210,E029,Batata frita,petisco,3150,1
+P0211,E029,Pastel (6 un),petisco,3150,1
+P0212,E029,Guaraná Jesus lata,refrigerante,900,1
+P0213,E029,Água mineral,agua,450,0
+P0214,E030,Cerveja long neck,cerveja,1900,1
+P0215,E030,Drink da casa,drink,3500,1
+P0216,E030,Dose de whisky,dose,1550,1
+P0217,E030,Batata frita,petisco,3900,1
+P0218,E030,Isca de peixe,petisco,4850,1
+P0219,E030,Guaraná Jesus lata,refrigerante,800,1
+P0220,E030,Água mineral,agua,450,0
+P0221,E031,Peixada,prato,4850,0
+P0222,E031,Moqueca,prato,3350,0
+P0223,E031,Batata frita,petisco,3800,1
+P0224,E031,Cerveja long neck,cerveja,900,1
+P0225,E031,Suco natural,refrigerante,700,1
+P0226,E031,Água mineral,agua,500,0
+P0227,E031,Caipirinha,drink,2000,1
+P0228,E032,Prato executivo,prato,8250,0
+P0229,E032,Arroz de cuxá com peixe,prato,8800,0
+P0230,E032,Batata frita,petisco,4450,1
+P0231,E032,Chope 300 ml,cerveja,1100,1
+P0232,E032,Refrigerante lata,refrigerante,700,1
+P0233,E032,Água mineral,agua,450,0
+P0234,E032,Caipirinha,drink,2650,1
+P0235,E033,Prato executivo,prato,8000,0
+P0236,E033,Arroz de cuxá com peixe,prato,7800,0
+P0237,E033,Pastel (6 un),petisco,2850,1
+P0238,E033,Cerveja 600 ml,cerveja,1400,1
+P0239,E033,Suco natural,refrigerante,650,1
+P0240,E033,Água mineral,agua,500,0
+P0241,E033,Gin tônica,drink,2850,1
+P0242,E034,Peixada,prato,3750,0
+P0243,E034,Prato executivo,prato,5200,0
+P0244,E034,Isca de peixe,petisco,3350,1
+P0245,E034,Cerveja 600 ml,cerveja,1050,1
+P0246,E034,Refrigerante lata,refrigerante,600,1
+P0247,E034,Água mineral,agua,450,0
+P0248,E034,Drink da casa,drink,2450,1
+P0249,E035,Peixada,prato,6700,0
+P0250,E035,Arroz de cuxá com peixe,prato,6050,0
+P0251,E035,Batata frita,petisco,5550,1
+P0252,E035,Cerveja 600 ml,cerveja,1850,1
+P0253,E035,Refrigerante lata,refrigerante,1050,1
+P0254,E035,Água com gás,agua,700,0
+P0255,E035,Gin tônica,drink,3450,1
+P0256,E036,Prato executivo,prato,5600,0
+P0257,E036,Peixada,prato,3450,0
+P0258,E036,Torresmo,petisco,2350,1
+P0259,E036,Cerveja 600 ml,cerveja,1200,1
+P0260,E036,Guaraná Jesus lata,refrigerante,750,1
+P0261,E036,Água com gás,agua,450,0
+P0262,E036,Drink da casa,drink,1900,1
+P0263,E037,Arroz de cuxá com peixe,prato,6850,0
+P0264,E037,Peixada,prato,4450,0
+P0265,E037,Batata frita,petisco,4900,1
+P0266,E037,Cerveja 600 ml,cerveja,1550,1
+P0267,E037,Suco natural,refrigerante,1000,1
+P0268,E037,Água mineral,agua,450,0
+P0269,E037,Caipirinha,drink,3550,1
+P0270,E038,Peixada,prato,6300,0
+P0271,E038,Arroz de cuxá com peixe,prato,4400,0
+P0272,E038,Torresmo,petisco,3900,1
+P0273,E038,Cerveja long neck,cerveja,1300,1
+P0274,E038,Suco natural,refrigerante,850,1
+P0275,E038,Água com gás,agua,350,0
+P0276,E038,Gin tônica,drink,1800,1
+P0277,E039,Peixada,prato,5450,0
+P0278,E039,Moqueca,prato,3800,0
+P0279,E039,Pastel (6 un),petisco,3050,1
+P0280,E039,Cerveja long neck,cerveja,1250,1
+P0281,E039,Suco natural,refrigerante,550,1
+P0282,E039,Água mineral,agua,350,0
+P0283,E039,Drink da casa,drink,2550,1
+P0284,E040,Prato executivo,prato,6400,0
+P0285,E040,Torresmo,petisco,3400,1
+P0286,E040,Chope 300 ml,cerveja,950,1
+P0287,E040,Suco natural,refrigerante,650,1
+P0288,E040,Água com gás,agua,350,0
+P0289,E040,Drink da casa,drink,2600,1
+P0290,E041,Ingresso pista,ingresso,2850,1
+P0291,E041,Cerveja 600 ml,cerveja,1000,1
+P0292,E041,Caipiroska,drink,1900,1
+P0293,E041,Suco natural,refrigerante,700,1
+P0294,E041,Água mineral,agua,500,0
+P0295,E042,Ingresso pista,ingresso,5300,1
+P0296,E042,Cerveja 600 ml,cerveja,1200,1
+P0297,E042,Gin tônica,drink,2500,1
+P0298,E042,Guaraná Jesus lata,refrigerante,800,1
+P0299,E042,Água com gás,agua,500,0
+P0300,E043,Ingresso antecipado,ingresso,3400,1
+P0301,E043,Cerveja 600 ml,cerveja,1100,1
+P0302,E043,Gin tônica,drink,2200,1
+P0303,E043,Guaraná Jesus lata,refrigerante,750,1
+P0304,E043,Água mineral,agua,450,0
+P0305,E044,Ingresso antecipado,ingresso,6100,1
+P0306,E044,Cerveja 600 ml,cerveja,1100,1
+P0307,E044,Caipirinha,drink,2900,1
+P0308,E044,Suco natural,refrigerante,650,1
+P0309,E044,Água com gás,agua,550,0
+P0310,E045,Ingresso antecipado,ingresso,6400,1
+P0311,E045,Cerveja 600 ml,cerveja,1200,1
+P0312,E045,Drink da casa,drink,2700,1
+P0313,E045,Suco natural,refrigerante,550,1
+P0314,E045,Água com gás,agua,450,0
+P0315,E046,Ingresso antecipado,ingresso,7150,1
+P0316,E046,Cerveja long neck,cerveja,1300,1
+P0317,E046,Caipiroska,drink,2300,1
+P0318,E046,Suco natural,refrigerante,850,1
+P0319,E046,Água mineral,agua,350,0
+P0320,E047,Ingresso antecipado,ingresso,5350,1
+P0321,E047,Chope 300 ml,cerveja,1500,1
+P0322,E047,Gin tônica,drink,2250,1
+P0323,E047,Refrigerante lata,refrigerante,600,1
+P0324,E047,Água mineral,agua,550,0
+P0325,E048,Ingresso antecipado,ingresso,2450,1
+P0326,E048,Cerveja 600 ml,cerveja,1000,1
+P0327,E048,Caipirinha,drink,2150,1
+P0328,E048,Guaraná Jesus lata,refrigerante,550,1
+P0329,E048,Água mineral,agua,300,0
+P0330,E049,Ingresso antecipado,ingresso,5200,1
+P0331,E049,Chope 300 ml,cerveja,1150,1
+P0332,E049,Caipirinha,drink,2350,1
+P0333,E049,Refrigerante lata,refrigerante,750,1
+P0334,E049,Água com gás,agua,350,0
+P0335,E050,Ingresso pista,ingresso,3750,1
+P0336,E050,Cerveja long neck,cerveja,1100,1
+P0337,E050,Caipirinha,drink,2850,1
+P0338,E050,Suco natural,refrigerante,750,1
+P0339,E050,Água com gás,agua,500,0
