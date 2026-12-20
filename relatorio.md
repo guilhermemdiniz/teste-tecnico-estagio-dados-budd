@@ -1,7 +1,7 @@
 # Relatório Técnico: Otimização Promocional e Estratégia de Crescimento (O2O) no budd
 
 **Candidato:** Guilherme de Matos Diniz  
-**Data:** 19 de novembro de 2026   
+**Data:** 19 de dezembro de 2026   
 **Ferramentas Utilizadas:** Python, Scipy (MILP / HiGHS Solver), Scikit-Learn, Statsmodels, Seaborn, Matplotlib  
 
 ---
